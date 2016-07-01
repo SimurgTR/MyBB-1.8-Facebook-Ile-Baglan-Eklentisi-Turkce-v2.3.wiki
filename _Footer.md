@@ -1,0 +1,1 @@
+© Copright by Simurg 2015-2016
