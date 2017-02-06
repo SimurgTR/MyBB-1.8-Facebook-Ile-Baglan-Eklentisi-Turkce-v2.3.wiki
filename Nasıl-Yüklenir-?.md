@@ -78,4 +78,4 @@ Bu bilgileri nereden öğrenebilirim diyorsanız **Status & Review** kısmından
 
 Kolay gelsin,
 Simurg
-www.huseyinkorbalta.com
+https://www.huseyinkorbalta.com
