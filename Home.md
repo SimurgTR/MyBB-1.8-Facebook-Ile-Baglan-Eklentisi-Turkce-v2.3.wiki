@@ -9,4 +9,4 @@ Eklenti kurulumu ile ilgili tüm detayları [buradan](https://github.com/SimurgT
 [http://mybb.com.tr](http://mybb.com.tr) ve [http://mybbdepo.com](http://mybbdepo.com)
 
 # Author Website
-[http://torrentdizindir.com](http://torrentdizindir.com)
+[https://www.huseyinkorbalta.com](https://www.huseyinkorbalta.com)
