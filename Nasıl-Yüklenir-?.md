@@ -78,4 +78,4 @@ Bu bilgileri nereden öğrenebilirim diyorsanız **Status & Review** kısmından
 
 Kolay gelsin,
 Simurg
-www.torrentdizindir.com
+www.huseyinkorbalta.com
